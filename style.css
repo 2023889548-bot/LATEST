@@ -1,0 +1,51 @@
+body {
+	background-color: pink;
+	font-family: arial;
+	}
+p {
+  color: red;
+  font-family: courier;
+  font-size: 100%;
+  }
+h2 {
+  color: red;
+  font-family: courier;
+  font-size: 160%;
+  }
+div {
+	color: yellow;
+	font-family: arial;
+	font-size: 120%;
+    }
+u {
+	color: red;
+	font-family: arial;
+}
+ul {
+	color: tomato;
+	font-family: arial;
+	display: flex;
+}
+#ONE {
+	list-style-type: none;
+		width: 600px;
+	background-color:#ffff00;
+}
+#TWO {
+	list-style-type: none;
+		width: 600px;
+	background-color:#f1f1f1;
+}
+li {
+	text-align: center;
+	border-bottom: 1px solid #555555;
+}
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+ul li{
+	float: left;
+}
